@@ -5,13 +5,13 @@
  "label": "晴",
  "severity": 0,
  "alert": "",
- "temp": -3.5,
- "feels": -7.3,
- "humidity": 68,
+ "temp": -0.8,
+ "feels": -4.3,
+ "humidity": 74,
  "wind": 5.0,
- "gust": 10.8,
+ "gust": 9.7,
  "precip": 0.0,
  "is_day": true,
- "updated": "2026-12-27T07:30",
+ "updated": "2026-12-28T07:45",
  "forced": false
 }
